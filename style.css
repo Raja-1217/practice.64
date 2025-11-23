@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+          linear-gradient(rgba(21, 20, 20, 0.4), rgba(35, 24, 24, 0.4)),
+     url(https://images.unsplash.com/photo-1493246507139-91e8fad9978e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8NGslMjBsYW5kc2NhcGV8ZW58MHx8MHx8fDA%3D);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.form{
+    height:70vh;
+    width: 24em;
+    /* background: rgb(99, 164, 104); */
+    background: linear-gradient(rgba(96, 81, 81, 0.4), rgba(144, 119, 119, 0.4)),
+    transparent;
+    border-radius: 150px;
+    box-shadow: 15px 10px rgb(104, 100, 100);
+}
+h2{ height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    font-size: 40px;
+    margin-bottom: 70px;
+    color: rgb(210, 207, 202);
+}
+.na{
+    margin-top: 19px;;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+.na input{
+     background: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)),
+    transparent;
+    /* background: rgb(191, 217, 140); */
+    width: 70%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    border-bottom: 2px solid rgb(56, 63, 40);
+    transition: 0.3s all ease-in;
+}
+.na input:hover{
+     background: rgb(232, 219, 219);
+     font-weight: 500;
+     color: rgb(0, 0, 0);
+     border-bottom: 1px solid rgb(56, 63, 40);
+
+}
+.fg{
+    margin-top:20px ; 
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 0px 50px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.remember{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size:15px;   
+    color: rgb(8, 16, 23);
+}
+.fg a{
+    text-decoration: none;
+    color: black;
+    transition: 0.3s ease all;
+}
+.fg a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+
+}
+button{
+    margin-top: 50px;
+    width: 60%;                       
+    padding: 15px;   
+     background: linear-gradient(rgba(215, 215, 215, 0.4), rgba(174, 166, 166, 0.4)),
+    transparent;                
+    /* background: rgb(191, 217, 140);    */
+    border: none;
+    border-radius: 10px;              
+    font-size: 16px;
+    border-bottom: 2px solid rgb(56, 63, 40); 
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-left: 79px;
+}
+button:hover{
+    background: linear-gradient(rgba(19, 10, 10, 0.4), rgba(64, 48, 48, 0.4)),
+    transparent; 
+     font-weight: 500;
+     color: white;
+     font-size: 17px;
+
+}
+
